@@ -1,0 +1,9 @@
+nav_behaviors:
+  ros__parameters:
+    action_name: nav_behaviors
+    # 100 Hz or more: Nav2 sends feedback at about 100 Hz, and a slower tick
+    # makes NavigateToPose time out waiting for its goal to be accepted.
+    tick_frequency: 100
+    groot2_port: 1667
+    behavior_trees:
+      - sprout_example_nav2/behavior_trees

@@ -1,0 +1,6 @@
+# BehaviorTree.ROS2 is not released for ROS 2 Jazzy.
+repositories:
+  BehaviorTree.ROS2:
+    type: git
+    url: https://github.com/BehaviorTree/BehaviorTree.ROS2.git
+    version: 6c6aa078ee7bc52fec98984bed4964556abf5beb

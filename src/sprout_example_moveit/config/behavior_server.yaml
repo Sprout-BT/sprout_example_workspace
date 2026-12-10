@@ -1,0 +1,7 @@
+arm_behaviors:
+  ros__parameters:
+    action_name: arm_behaviors
+    tick_frequency: 100
+    groot2_port: 1667
+    behavior_trees:
+      - sprout_example_moveit/behavior_trees

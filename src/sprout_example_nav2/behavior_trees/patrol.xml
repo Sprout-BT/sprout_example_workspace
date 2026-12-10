@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<root BTCPP_format="4">
+  <BehaviorTree ID="GoToPose">
+    <NavigateToPose x="0.5" y="1.8" yaw="1.57"/>
+  </BehaviorTree>
+
+  <BehaviorTree ID="Patrol">
+    <Repeat num_cycles="-1">
+      <Sequence>
+        <NavigateToPose name="East" x="1.8" y="-0.5" yaw="1.57"/>
+        <NavigateToPose name="North" x="0.5" y="1.8" yaw="3.14"/>
+        <NavigateToPose name="South" x="-0.5" y="-1.8" yaw="0.0"/>
+      </Sequence>
+    </Repeat>
+  </BehaviorTree>
+</root>
